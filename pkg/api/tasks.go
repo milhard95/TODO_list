@@ -7,8 +7,6 @@ import (
 	"time"
 )
 
-const searchDateFormat = "02.01.2006"
-
 func tasksHandler(w http.ResponseWriter, r *http.Request) {
 
 	textSearch := strings.TrimSpace(r.URL.Query().Get("search"))
