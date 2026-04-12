@@ -27,7 +27,7 @@ func DoneTask(id string) error {
 		}
 		return nil
 	}
-	prevDate, err := time.Parse(dateFormat, t.Date)
+	prevDate, err := time.Parse("20060102", t.Date)
 	if err != nil {
 		return errors.New("incorrect date format")
 	}

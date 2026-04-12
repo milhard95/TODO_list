@@ -9,11 +9,6 @@ import (
 	"time"
 )
 
-const (
-	dateFormat       = "20060102"
-	searchDateFormat = "02.01.2006"
-)
-
 func writeJSON(w http.ResponseWriter, status int, data any) {
 	w.Header().Set("Content-Type", "application/json")
 	w.WriteHeader(status)
